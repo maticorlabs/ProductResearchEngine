@@ -1,0 +1,26 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        SELECT id AS \"id!: Hyphenated\" FROM clusters\n        WHERE cross_source_status = 'sufficient' AND name IS NULL AND embedding_model = ?\n        ORDER BY created_at\n        ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id!: Hyphenated",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "id"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "22c1e1fd01d8490fb2e7465c15bf7f08235d5b293d25231ee34934c1bf09868a"
+}

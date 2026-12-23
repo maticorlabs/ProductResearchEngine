@@ -1,0 +1,62 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        SELECT\n            id              AS \"id!: Hyphenated\",\n            source_platform AS \"source_platform!: SourcePlatform\",\n            source_url      AS \"source_url!\",\n            verbatim_quote  AS \"verbatim_quote!\"\n        FROM evidence_units WHERE cluster_id = ?\n        ORDER BY created_at, id\n        ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id!: Hyphenated",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "name": "source_platform!: SourcePlatform",
+        "ordinal": 1,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "source_platform"
+          }
+        }
+      },
+      {
+        "name": "source_url!",
+        "ordinal": 2,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "source_url"
+          }
+        }
+      },
+      {
+        "name": "verbatim_quote!",
+        "ordinal": 3,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "verbatim_quote"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "babe477f80fa33c4126c2c4a478e51a31482481fcb05edae678ed2f519b180c4"
+}

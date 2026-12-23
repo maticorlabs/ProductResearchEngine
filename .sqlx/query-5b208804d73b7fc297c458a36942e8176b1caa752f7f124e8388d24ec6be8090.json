@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        INSERT INTO raw_documents (\n            id, source_url, fetch_url, source_platform, fetched_at,\n            http_status, content_type, raw_body, body_sha256\n        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)\n        ON CONFLICT (source_url, body_sha256) DO NOTHING\n        ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 9
+    },
+    "nullable": []
+  },
+  "hash": "5b208804d73b7fc297c458a36942e8176b1caa752f7f124e8388d24ec6be8090"
+}

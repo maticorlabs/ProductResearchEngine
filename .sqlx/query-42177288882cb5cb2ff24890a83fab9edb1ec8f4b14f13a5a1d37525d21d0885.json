@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "UPDATE clusters SET cross_source_status = ?, updated_at = ? WHERE id = ?",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 3
+    },
+    "nullable": []
+  },
+  "hash": "42177288882cb5cb2ff24890a83fab9edb1ec8f4b14f13a5a1d37525d21d0885"
+}

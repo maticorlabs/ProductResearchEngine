@@ -1,0 +1,39 @@
+# The single vertical this engine researches (CLAUDE.md §5: hard-coded, one vertical).
+# Name it before keyword searches matter; front page + explicit threads work without it.
+vertical = "unset"
+
+[hackernews]
+front_page = true
+front_page_limit = 30
+# Discovered stories below this comment count are skipped; thread_ids are always fetched.
+min_comments = 10
+# 8863 = 2007 Dropbox launch thread (known-good fixture).
+thread_ids = [8863]
+# Algolia search_by_date queries, e.g. ["changelog tooling", "release notes"].
+search_queries = []
+search_limit = 20
+
+[extract]
+# genai model name. A bare name resolves to local Ollama; "groq::<model>" uses Groq (needs GROQ_API_KEY).
+model = "qwen2.5:7b"
+# Items shorter than this are not sent to the model.
+min_item_chars = 80
+# Batches stay inside Ollama's default 4096-token context; longer single items are skipped and counted.
+batch_max_items = 8
+batch_max_chars = 5000
+
+[cluster]
+embedding_model = "nomic-embed-text"
+# nomic-embed-text expects a task prefix; use "" for models that don't.
+embedding_prefix = "clustering: "
+# Spec target is Gemini (e.g. "gemini-3.5-flash-lite", needs GEMINI_API_KEY); local qwen until then.
+synthesis_model = "qwen2.5:7b"
+# Only units at or above this pain are clustered (CLAUDE.md §3).
+min_pain = 6
+# Starting point; calibrate once there is real cross-platform data.
+similarity_threshold = 0.75
+
+[fetch]
+# Per domain, evenly spaced. Algolia allows ~10k requests/hour per IP.
+requests_per_second = 1.0
+max_retries = 4

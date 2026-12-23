@@ -1,0 +1,170 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        SELECT\n            id                     AS \"id!: Hyphenated\",\n            source_url             AS \"source_url!\",\n            source_platform        AS \"source_platform!: SourcePlatform\",\n            source_timestamp       AS \"source_timestamp!: DateTime<Utc>\",\n            verbatim_quote         AS \"verbatim_quote!\",\n            pain_intensity         AS \"pain_intensity!: i16\",\n            workaround_description AS \"workaround_description?\",\n            wtp_signal             AS \"wtp_signal?: bool\",\n            wtp_quote              AS \"wtp_quote?\",\n            competitor_mentions    AS \"competitor_mentions?: Json<Vec<CompetitorMention>>\",\n            cluster_id             AS \"cluster_id?: Hyphenated\",\n            extraction_model       AS \"extraction_model!\",\n            created_at             AS \"created_at!: DateTime<Utc>\"\n        FROM evidence_units\n        WHERE id = ?\n        ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id!: Hyphenated",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "name": "source_url!",
+        "ordinal": 1,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "source_url"
+          }
+        }
+      },
+      {
+        "name": "source_platform!: SourcePlatform",
+        "ordinal": 2,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "source_platform"
+          }
+        }
+      },
+      {
+        "name": "source_timestamp!: DateTime<Utc>",
+        "ordinal": 3,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "source_timestamp"
+          }
+        }
+      },
+      {
+        "name": "verbatim_quote!",
+        "ordinal": 4,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "verbatim_quote"
+          }
+        }
+      },
+      {
+        "name": "pain_intensity!: i16",
+        "ordinal": 5,
+        "type_info": "Integer",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "pain_intensity"
+          }
+        }
+      },
+      {
+        "name": "workaround_description?",
+        "ordinal": 6,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "workaround_description"
+          }
+        }
+      },
+      {
+        "name": "wtp_signal?: bool",
+        "ordinal": 7,
+        "type_info": "Integer",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "wtp_signal"
+          }
+        }
+      },
+      {
+        "name": "wtp_quote?",
+        "ordinal": 8,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "wtp_quote"
+          }
+        }
+      },
+      {
+        "name": "competitor_mentions?: Json<Vec<CompetitorMention>>",
+        "ordinal": 9,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "competitor_mentions"
+          }
+        }
+      },
+      {
+        "name": "cluster_id?: Hyphenated",
+        "ordinal": 10,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "cluster_id"
+          }
+        }
+      },
+      {
+        "name": "extraction_model!",
+        "ordinal": 11,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "extraction_model"
+          }
+        }
+      },
+      {
+        "name": "created_at!: DateTime<Utc>",
+        "ordinal": 12,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "created_at"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ]
+  },
+  "hash": "4b1d3e8fd788f547e6d53abbc4d7f811867894d4e05596d75e60444427ac41a1"
+}

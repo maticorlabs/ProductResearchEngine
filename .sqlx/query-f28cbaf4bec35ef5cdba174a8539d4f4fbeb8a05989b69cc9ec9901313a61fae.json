@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        INSERT INTO extraction_dead_letters (\n            id, raw_document_id, source_url, extraction_model, failure_kind,\n            error, raw_input, model_output, created_at\n        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)\n        ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 9
+    },
+    "nullable": []
+  },
+  "hash": "f28cbaf4bec35ef5cdba174a8539d4f4fbeb8a05989b69cc9ec9901313a61fae"
+}

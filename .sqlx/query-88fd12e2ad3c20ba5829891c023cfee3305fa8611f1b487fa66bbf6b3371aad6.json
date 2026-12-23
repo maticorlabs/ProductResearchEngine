@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        UPDATE clusters\n        SET name = ?, synthesis = ?, cited_evidence_ids = ?, synthesis_model = ?, updated_at = ?\n        WHERE id = ? AND cross_source_status = 'sufficient'\n        ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 6
+    },
+    "nullable": []
+  },
+  "hash": "88fd12e2ad3c20ba5829891c023cfee3305fa8611f1b487fa66bbf6b3371aad6"
+}

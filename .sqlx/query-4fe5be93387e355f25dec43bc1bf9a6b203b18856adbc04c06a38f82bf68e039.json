@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            INSERT INTO clusters (id, cross_source_status, embedding_model, created_at, updated_at)\n            VALUES (?, ?, ?, ?, ?)\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 5
+    },
+    "nullable": []
+  },
+  "hash": "4fe5be93387e355f25dec43bc1bf9a6b203b18856adbc04c06a38f82bf68e039"
+}

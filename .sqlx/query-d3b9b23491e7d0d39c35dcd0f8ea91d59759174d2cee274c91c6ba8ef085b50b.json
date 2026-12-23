@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "UPDATE evidence_units SET cluster_id = ? WHERE id = ? AND cluster_id IS NULL",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": []
+  },
+  "hash": "d3b9b23491e7d0d39c35dcd0f8ea91d59759174d2cee274c91c6ba8ef085b50b"
+}

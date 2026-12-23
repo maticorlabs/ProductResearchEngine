@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            INSERT INTO extracted_items (\n                source_url, extraction_model, raw_document_id, outcome, units_inserted, processed_at\n            ) VALUES (?, ?, ?, ?, ?, ?)\n            ON CONFLICT (source_url, extraction_model) DO NOTHING\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 6
+    },
+    "nullable": []
+  },
+  "hash": "1437370b7c9b0a1dc41f7ff7819354df46c168ff025bf1033d6f8b2281adae47"
+}

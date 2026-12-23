@@ -1,0 +1,110 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        SELECT\n            r.id               AS \"id!: Hyphenated\",\n            r.source_url       AS \"source_url!\",\n            r.fetch_url        AS \"fetch_url!\",\n            r.source_platform  AS \"source_platform!: SourcePlatform\",\n            r.fetched_at       AS \"fetched_at!: DateTime<Utc>\",\n            r.http_status      AS \"http_status!: u16\",\n            r.content_type     AS \"content_type?\",\n            r.raw_body         AS \"raw_body!\"\n        FROM raw_documents r\n        WHERE r.fetched_at = (\n                SELECT MAX(fetched_at) FROM raw_documents WHERE source_url = r.source_url\n              )\n          AND (?1 IS NULL OR r.source_url = ?1)\n        ORDER BY r.source_url\n        ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id!: Hyphenated",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "raw_documents",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "name": "source_url!",
+        "ordinal": 1,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "raw_documents",
+            "name": "source_url"
+          }
+        }
+      },
+      {
+        "name": "fetch_url!",
+        "ordinal": 2,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "raw_documents",
+            "name": "fetch_url"
+          }
+        }
+      },
+      {
+        "name": "source_platform!: SourcePlatform",
+        "ordinal": 3,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "raw_documents",
+            "name": "source_platform"
+          }
+        }
+      },
+      {
+        "name": "fetched_at!: DateTime<Utc>",
+        "ordinal": 4,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "raw_documents",
+            "name": "fetched_at"
+          }
+        }
+      },
+      {
+        "name": "http_status!: u16",
+        "ordinal": 5,
+        "type_info": "Integer",
+        "origin": {
+          "Table": {
+            "table": "raw_documents",
+            "name": "http_status"
+          }
+        }
+      },
+      {
+        "name": "content_type?",
+        "ordinal": 6,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "raw_documents",
+            "name": "content_type"
+          }
+        }
+      },
+      {
+        "name": "raw_body!",
+        "ordinal": 7,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "raw_documents",
+            "name": "raw_body"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ]
+  },
+  "hash": "77288e6896cfed8a832e18e765266e6f36218a31dd3e334441c2a5bbdaab0cea"
+}

@@ -1,0 +1,38 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        SELECT e.id AS \"id!: Hyphenated\", e.verbatim_quote AS \"verbatim_quote!\"\n        FROM evidence_units e\n        WHERE e.pain_intensity >= ?1\n          AND NOT EXISTS (\n              SELECT 1 FROM evidence_embeddings x\n              WHERE x.evidence_id = e.id AND x.embedding_model = ?2\n          )\n        ORDER BY e.created_at, e.id\n        ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id!: Hyphenated",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "name": "verbatim_quote!",
+        "ordinal": 1,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "verbatim_quote"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": [
+      false,
+      false
+    ]
+  },
+  "hash": "68712af69d8be14c00d073a96b9d36f22c8f2725e006e12b5ea7aa7239350ec0"
+}

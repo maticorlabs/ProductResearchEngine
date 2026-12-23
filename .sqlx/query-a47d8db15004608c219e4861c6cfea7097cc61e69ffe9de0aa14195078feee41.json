@@ -1,0 +1,26 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT source_url FROM extracted_items WHERE extraction_model = ?",
+  "describe": {
+    "columns": [
+      {
+        "name": "source_url",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "extracted_items",
+            "name": "source_url"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "a47d8db15004608c219e4861c6cfea7097cc61e69ffe9de0aa14195078feee41"
+}

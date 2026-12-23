@@ -1,0 +1,62 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        SELECT\n            e.id              AS \"id!: Hyphenated\",\n            e.source_platform AS \"source_platform!: SourcePlatform\",\n            e.cluster_id      AS \"cluster_id?: Hyphenated\",\n            x.vector          AS \"vector!: Vec<u8>\"\n        FROM evidence_units e\n        JOIN evidence_embeddings x ON x.evidence_id = e.id AND x.embedding_model = ?1\n        LEFT JOIN clusters c ON c.id = e.cluster_id\n        WHERE e.pain_intensity >= ?2\n          AND (e.cluster_id IS NULL OR c.embedding_model = ?1)\n        ORDER BY e.created_at, e.id\n        ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id!: Hyphenated",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "name": "source_platform!: SourcePlatform",
+        "ordinal": 1,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "source_platform"
+          }
+        }
+      },
+      {
+        "name": "cluster_id?: Hyphenated",
+        "ordinal": 2,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "evidence_units",
+            "name": "cluster_id"
+          }
+        }
+      },
+      {
+        "name": "vector!: Vec<u8>",
+        "ordinal": 3,
+        "type_info": "Blob",
+        "origin": {
+          "Table": {
+            "table": "evidence_embeddings",
+            "name": "vector"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": [
+      false,
+      false,
+      true,
+      false
+    ]
+  },
+  "hash": "935af3cdc25cfa22fd926dd5892563197a58ece2f25ebe2eef4c5516025b12fc"
+}

@@ -1,0 +1,122 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        SELECT\n            id                  AS \"id!: Hyphenated\",\n            name                AS \"name?\",\n            synthesis           AS \"synthesis?\",\n            cross_source_status AS \"cross_source_status!: CrossSourceStatus\",\n            embedding_model     AS \"embedding_model?\",\n            synthesis_model     AS \"synthesis_model?\",\n            cited_evidence_ids  AS \"cited_evidence_ids?: Json<Vec<Uuid>>\",\n            created_at          AS \"created_at!: DateTime<Utc>\",\n            updated_at          AS \"updated_at?: DateTime<Utc>\"\n        FROM clusters WHERE id = ?\n        ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id!: Hyphenated",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "id"
+          }
+        }
+      },
+      {
+        "name": "name?",
+        "ordinal": 1,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "name"
+          }
+        }
+      },
+      {
+        "name": "synthesis?",
+        "ordinal": 2,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "synthesis"
+          }
+        }
+      },
+      {
+        "name": "cross_source_status!: CrossSourceStatus",
+        "ordinal": 3,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "cross_source_status"
+          }
+        }
+      },
+      {
+        "name": "embedding_model?",
+        "ordinal": 4,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "embedding_model"
+          }
+        }
+      },
+      {
+        "name": "synthesis_model?",
+        "ordinal": 5,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "synthesis_model"
+          }
+        }
+      },
+      {
+        "name": "cited_evidence_ids?: Json<Vec<Uuid>>",
+        "ordinal": 6,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "cited_evidence_ids"
+          }
+        }
+      },
+      {
+        "name": "created_at!: DateTime<Utc>",
+        "ordinal": 7,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "created_at"
+          }
+        }
+      },
+      {
+        "name": "updated_at?: DateTime<Utc>",
+        "ordinal": 8,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "clusters",
+            "name": "updated_at"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true
+    ]
+  },
+  "hash": "d8cf62e05c02662edf08c02ff392888da80e22aacf21c919dd15ece53a8e53da"
+}

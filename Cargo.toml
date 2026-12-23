@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["crates/cluster", "crates/evidence-core", "crates/extract", "crates/ingest", "crates/llm", "crates/research-engine"]

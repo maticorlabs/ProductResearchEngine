@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n        INSERT INTO evidence_units (\n            id, source_url, source_platform, source_timestamp, verbatim_quote,\n            pain_intensity, workaround_description, wtp_signal, wtp_quote,\n            competitor_mentions, cluster_id, extraction_model, created_at\n        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)\n        ON CONFLICT (source_url, verbatim_quote) DO NOTHING\n        ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 13
+    },
+    "nullable": []
+  },
+  "hash": "a3d331735355fa9869980f6ed97cf913da6bb86ba728405588e79f855e755d4a"
+}

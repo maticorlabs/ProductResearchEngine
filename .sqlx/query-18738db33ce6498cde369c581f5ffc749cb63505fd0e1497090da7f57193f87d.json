@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            INSERT INTO evidence_embeddings (evidence_id, embedding_model, dimensions, vector, created_at)\n            VALUES (?, ?, ?, ?, ?)\n            ON CONFLICT (evidence_id, embedding_model) DO NOTHING\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 5
+    },
+    "nullable": []
+  },
+  "hash": "18738db33ce6498cde369c581f5ffc749cb63505fd0e1497090da7f57193f87d"
+}

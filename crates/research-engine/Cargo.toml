@@ -1,0 +1,18 @@
+[package]
+name = "research-engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+cluster = { version = "0.1.0", path = "../cluster" }
+evidence-core = { version = "0.1.0", path = "../evidence-core" }
+extract = { version = "0.1.0", path = "../extract" }
+ingest = { version = "0.1.0", path = "../ingest" }
+llm = { version = "0.1.0", path = "../llm" }
+serde = { version = "1.0.229", features = ["derive"] }
+sqlx = { version = "0.9.1", default-features = false, features = ["sqlite"] }
+tokio = { version = "1.54.1", features = ["full"] }
+toml = "1.2.3"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
